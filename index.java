@@ -1,35 +1,28 @@
 public class index {
     public static void main(String[] args) {
-        System.out.println("uninove - universidade nove de julho");
+        double preco = 100;
+        double desconto;
+        double valor_final;
 
-        // operadores de comparação
-        // >; >=; <; <=; != (diferente)
-
-        int valor1 = 30;
-        int valor2 = 15;
-
-        boolean booleano4 = valor1 != valor2;
-        boolean booleano = 10 == 5;
-        boolean booleano2 = 10 < 5;
-        boolean booleano3 = 10 != 5;
-        boolean booleano5 = (valor1 + valor2) != valor2;
-        System.out.println("boleano: "+ booleano);
-        System.out.println("boleano: "+ booleano2);
-        System.out.println("boleano: "+ booleano3);
-        System.out.println("boleano: "+ booleano4);
-        System.out.println("boleano: "+ booleano5);
-
+        if(preco >= 5000){
+            System.out.println("o desconto para esse valor é 13% ");
+             desconto = 13;
+        } else if(preco >= 4500 && preco <= 5000){
+            System.out.println("o desconto é de 10%");
+             desconto = 10;
+        } else if(preco >= 3000 && preco <= 4500){
+            System.out.println("o desconto é de 9%");
+             desconto = 9;
+        } else if(preco >= 2500 && preco <= 3000){
+            System.out.println("o desconto é de 7%");
+             desconto = 7;
+        } else{
+            System.out.println("nenhum desconto foi aplicado");
+             desconto = 0;
+        }
+        valor_final = preco - (preco * desconto / 100);
+        System.out.println("Preço: R$ " + preco);
+        System.out.println("Desconto: " + desconto + "%");
+        System.out.println("Valor final: R$ " + valor_final);
     }
 }
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
-//gesgrgereberbedbedbedbsb
